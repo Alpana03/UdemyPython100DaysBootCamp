@@ -1,0 +1,22 @@
+# fruits = ["Apple", "Banana", "Orange"]
+# for fruit in fruits:
+#     print(fruit)
+#     print(fruit + " pie")
+# print(fruits)
+# student_scores = [150, 142, 185, 120, 171, 184, 149, 24, 59, 68, 199, 78, 65, 89, 86, 55, 91, 64, 89]
+# total = sum(student_scores)
+# print(f"Total score of student is:", total)
+# total = 0
+# for score in student_scores:
+#     total += score
+#     print(total)
+# print(total)
+# maximum_score = max(student_scores)
+# print(maximum_score)
+
+student_scores = [150, 142, 185, 120, 171, 184, 149, 24, 59, 68, 199, 78, 65, 89, 86, 55, 91, 64, 89]
+highest_score = 0
+for score in student_scores:
+    if score > highest_score:
+        highest_score = score
+print(f"Highest score is:", highest_score)
